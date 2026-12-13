@@ -38,22 +38,22 @@ Total: **933,538** lines of code across **4222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 36,994 · **Forks**: 1,573 · **Open issues**: 2,127 · **Contributors**: 1,080
+- **Stars**: 37,011 · **Forks**: 1,574 · **Open issues**: 2,130 · **Contributors**: 1,080
 
 ## Totals (cumulative)
 
-- **Releases**: 693 · **Merged PRs**: 9640 · **Open PRs**: 22 · **Closed issues**: 2108 · **Open issues**: 19 · **Commits**: 11319
+- **Releases**: 693 · **Merged PRs**: 9640 · **Open PRs**: 24 · **Closed issues**: 2109 · **Open issues**: 21 · **Commits**: 11319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 18 | 612 | 22 | 198 | 19 | 1216 |
-| last60d | 2026-10-13 | 41 | 1364 | 22 | 447 | 19 | 2604 |
-| 90d | 2026-09-13 | 62 | 2233 | 22 | 539 | 19 | 4015 |
-| last180d | 2026-06-15 | 100 | 4107 | 22 | 539 | 19 | 6149 |
-| 360d | 2025-12-17 | 100 | 5953 | 22 | 539 | 19 | 9056 |
-| last720d | 2024-12-22 | 100 | 7649 | 22 | 670 | 19 | 7984 |
+| 30d | 2026-11-13 | 17 | 593 | 24 | 182 | 21 | 977 |
+| last60d | 2026-10-14 | 40 | 1319 | 24 | 443 | 21 | 2179 |
+| 90d | 2026-09-14 | 61 | 2207 | 24 | 540 | 21 | 3724 |
+| last180d | 2026-06-16 | 100 | 4099 | 24 | 540 | 21 | 6088 |
+| 360d | 2025-12-18 | 100 | 5927 | 24 | 540 | 21 | 8928 |
+| last720d | 2024-12-23 | 100 | 7643 | 24 | 670 | 21 | 7969 |
 
 ## Release assets
 
@@ -119,18 +119,6 @@ Total: **933,538** lines of code across **4222** files in the top 5 languages.
 | [SHASUMS512.txt.minisig](https://github.com/jdx/mise/releases/download/v2026.12.7/SHASUMS512.txt.minisig) | 309 B | `other` |
 | [v2026.12.7.tar.gz.sig](https://github.com/jdx/mise/releases/download/v2026.12.7/v2026.12.7.tar.gz.sig) | 566 B | `other` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/mise). **3** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2026.12.6` | ⚠️ outdated |
-| Homebrew | `2026.12.6` | ⚠️ outdated |
-| Nix unstable | `2026.11.6` | ⚠️ outdated |
-| Void | `2026.10.17` | ⚠️ outdated |
-| Alpine edge | `2026.10.24` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mise lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mise` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -140,4 +128,4 @@ Install metadata for mise lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:00:31Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:09:27Z._
