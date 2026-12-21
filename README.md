@@ -14,15 +14,15 @@ x install mise
 
 ## Code insight
 
-Total: **1,025,595** lines of code across **4517** files in the top 5 languages.
+Total: **1,060,513** lines of code across **4662** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 708,752 | 37,868 | 54,098 | 1297 |
-| Bash | 122,074 | 24,269 | 22,913 | 2090 |
+| Rust | 739,327 | 39,341 | 55,869 | 1394 |
+| Bash | 125,948 | 24,791 | 23,214 | 2137 |
 | Yaml | 118,712 | 156 | 778 | 4 |
-| Json | 29,447 | 0 | 0 | 26 |
-| Toml | 14,365 | 697 | 1,113 | 1100 |
+| Json | 29,542 | 0 | 0 | 26 |
+| Toml | 14,496 | 699 | 1,118 | 1101 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,025,595** lines of code across **4517** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2026.12.14` (2026-12-19)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 60
 
 ## Popularity
 
-- **Stars**: 37,217 · **Forks**: 1,579 · **Open issues**: 2,179 · **Contributors**: 1,079
+- **Stars**: 37,246 · **Forks**: 1,579 · **Open issues**: 2,187 · **Contributors**: 1,079
 
 ## Totals (cumulative)
 
-- **Releases**: 700 · **Merged PRs**: 9946 · **Open PRs**: 29 · **Closed issues**: 2176 · **Open issues**: 3 · **Commits**: 11625
+- **Releases**: 700 · **Merged PRs**: 9952 · **Open PRs**: 11 · **Closed issues**: 2176 · **Open issues**: 11 · **Commits**: 11631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 21 | 781 | 29 | 189 | 3 | 1333 |
-| last60d | 2026-10-21 | 41 | 1393 | 29 | 462 | 3 | 2426 |
-| 90d | 2026-09-21 | 63 | 2349 | 29 | 607 | 3 | 3939 |
-| last180d | 2026-06-23 | 100 | 4359 | 29 | 607 | 3 | 6614 |
-| 360d | 2025-12-25 | 100 | 6179 | 29 | 607 | 3 | 9478 |
-| last720d | 2024-12-30 | 100 | 7927 | 29 | 709 | 3 | 8235 |
+| 30d | 2026-11-21 | 20 | 752 | 11 | 181 | 11 | 1341 |
+| last60d | 2026-10-22 | 40 | 1381 | 11 | 453 | 11 | 2434 |
+| 90d | 2026-09-22 | 63 | 2333 | 11 | 607 | 11 | 3947 |
+| last180d | 2026-06-24 | 100 | 4349 | 11 | 607 | 11 | 6622 |
+| 360d | 2025-12-26 | 100 | 6183 | 11 | 607 | 11 | 9486 |
+| last720d | 2024-12-31 | 100 | 7931 | 11 | 705 | 11 | 8227 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for mise lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:47:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:34:55Z._
