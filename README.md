@@ -14,15 +14,15 @@ x install mise
 
 ## Code insight
 
-Total: **1,226,429** lines of code across **5047** files in the top 5 languages.
+Total: **1,272,761** lines of code across **5177** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 863,151 | 46,700 | 63,867 | 1525 |
-| Bash | 160,640 | 29,346 | 26,998 | 2381 |
+| Rust | 899,690 | 48,161 | 66,389 | 1589 |
+| Bash | 168,038 | 30,310 | 27,717 | 2445 |
 | Yaml | 119,860 | 179 | 782 | 4 |
-| Json | 31,098 | 0 | 0 | 30 |
-| Toml | 14,875 | 732 | 1,157 | 1107 |
+| Json | 31,353 | 0 | 0 | 31 |
+| Toml | 14,944 | 742 | 1,162 | 1108 |
 
 ## Source
 
@@ -32,93 +32,93 @@ Total: **1,226,429** lines of code across **5047** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.22` (2026-12-30)
-- **Last commit**: 2026-12-31
+- **Latest**: `v2026.12.23` (2026-12-31)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 60
 
 ## Popularity
 
-- **Stars**: 37,637 · **Forks**: 1,594 · **Open issues**: 2,285 · **Contributors**: 1,078
+- **Stars**: 37,666 · **Forks**: 1,594 · **Open issues**: 2,292 · **Contributors**: 1,078
 
 ## Totals (cumulative)
 
-- **Releases**: 708 · **Merged PRs**: 10484 · **Open PRs**: 7 · **Closed issues**: 2285 · **Open issues**: 0 · **Commits**: 12163
+- **Releases**: 709 · **Merged PRs**: 10589 · **Open PRs**: 4 · **Closed issues**: 2292 · **Open issues**: 0 · **Commits**: 12268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 23 | 1018 | 7 | 232 | 0 | 1817 |
-| last60d | 2026-11-01 | 40 | 1682 | 7 | 483 | 0 | 3169 |
-| 90d | 2026-10-02 | 65 | 2560 | 7 | 677 | 0 | 4777 |
-| last180d | 2026-07-04 | 100 | 4788 | 7 | 716 | 0 | 7529 |
-| 360d | 2026-01-05 | 100 | 6666 | 7 | 716 | 0 | 10448 |
-| last720d | 2025-01-10 | 100 | 8405 | 7 | 791 | 0 | 8675 |
+| 30d | 2026-12-02 | 23 | 1098 | 4 | 231 | 0 | 2019 |
+| last60d | 2026-11-02 | 41 | 1764 | 4 | 480 | 0 | 3371 |
+| 90d | 2026-10-03 | 65 | 2652 | 4 | 683 | 0 | 4979 |
+| last180d | 2026-07-05 | 100 | 4887 | 4 | 723 | 0 | 7731 |
+| 360d | 2026-01-06 | 100 | 6768 | 4 | 723 | 0 | 10650 |
+| last720d | 2025-01-11 | 100 | 8502 | 4 | 798 | 0 | 8762 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install.ps1](https://github.com/jdx/mise/releases/download/v2026.12.22/install.ps1) | 12.8 KiB | `other` |
-| [install.ps1.minisig](https://github.com/jdx/mise/releases/download/v2026.12.22/install.ps1.minisig) | 306 B | `other` |
-| [install.ps1.sig](https://github.com/jdx/mise/releases/download/v2026.12.22/install.ps1.sig) | 5.6 KiB | `other` |
-| [install.sh](https://github.com/jdx/mise/releases/download/v2026.12.22/install.sh) | 18.7 KiB | `other` |
-| [install.sh.minisig](https://github.com/jdx/mise/releases/download/v2026.12.22/install.sh.minisig) | 305 B | `other` |
-| [install.sh.sig](https://github.com/jdx/mise/releases/download/v2026.12.22/install.sh.sig) | 7.1 KiB | `other` |
-| [mise-v2026.12.22-freebsd-x64](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-freebsd-x64) | 226.9 MiB | `other` |
-| [mise-v2026.12.22-freebsd-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-freebsd-x64.tar.gz) | 83.0 MiB | `native/unknown` |
-| [mise-v2026.12.22-freebsd-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-freebsd-x64.tar.xz) | 50.6 MiB | `other` |
-| [mise-v2026.12.22-freebsd-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-freebsd-x64.tar.zst) | 58.5 MiB | `other` |
-| [mise-v2026.12.22-linux-arm64](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64) | 212.0 MiB | `native/linux/arm64` |
-| [mise-v2026.12.22-linux-arm64-musl](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64-musl) | 212.6 MiB | `native/linux/arm64/musl` |
-| [mise-v2026.12.22-linux-arm64-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64-musl.tar.gz) | 84.5 MiB | `native/linux/arm64/musl` |
-| [mise-v2026.12.22-linux-arm64-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64-musl.tar.xz) | 48.4 MiB | `native/linux/arm64/musl` |
-| [mise-v2026.12.22-linux-arm64-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64-musl.tar.zst) | 59.9 MiB | `native/linux/arm64/musl` |
-| [mise-v2026.12.22-linux-arm64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64.tar.gz) | 83.8 MiB | `native/linux/arm64` |
-| [mise-v2026.12.22-linux-arm64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64.tar.xz) | 48.4 MiB | `native/linux/arm64` |
-| [mise-v2026.12.22-linux-arm64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-arm64.tar.zst) | 59.8 MiB | `native/linux/arm64` |
-| [mise-v2026.12.22-linux-armv7](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7) | 221.0 MiB | `native/linux/arm` |
-| [mise-v2026.12.22-linux-armv7-musl](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7-musl) | 221.8 MiB | `native/linux/arm/musl` |
-| [mise-v2026.12.22-linux-armv7-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7-musl.tar.gz) | 85.6 MiB | `native/linux/arm/musl` |
-| [mise-v2026.12.22-linux-armv7-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7-musl.tar.xz) | 49.9 MiB | `native/linux/arm/musl` |
-| [mise-v2026.12.22-linux-armv7-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7-musl.tar.zst) | 62.1 MiB | `native/linux/arm/musl` |
-| [mise-v2026.12.22-linux-armv7.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7.tar.gz) | 86.4 MiB | `native/linux/arm` |
-| [mise-v2026.12.22-linux-armv7.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7.tar.xz) | 50.5 MiB | `native/linux/arm` |
-| [mise-v2026.12.22-linux-armv7.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-armv7.tar.zst) | 63.0 MiB | `native/linux/arm` |
-| [mise-v2026.12.22-linux-x64](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64) | 246.3 MiB | `other` |
-| [mise-v2026.12.22-linux-x64-musl](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64-musl) | 224.1 MiB | `other` |
-| [mise-v2026.12.22-linux-x64-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64-musl.tar.gz) | 74.9 MiB | `native/unknown` |
-| [mise-v2026.12.22-linux-x64-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64-musl.tar.xz) | 46.8 MiB | `other` |
-| [mise-v2026.12.22-linux-x64-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64-musl.tar.zst) | 53.5 MiB | `other` |
-| [mise-v2026.12.22-linux-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64.tar.gz) | 81.3 MiB | `native/unknown` |
-| [mise-v2026.12.22-linux-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64.tar.xz) | 49.2 MiB | `other` |
-| [mise-v2026.12.22-linux-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-linux-x64.tar.zst) | 58.8 MiB | `other` |
-| [mise-v2026.12.22-macos-arm64](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-arm64) | 184.2 MiB | `native/darwin/arm64` |
-| [mise-v2026.12.22-macos-arm64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-arm64.tar.gz) | 66.7 MiB | `native/darwin/arm64` |
-| [mise-v2026.12.22-macos-arm64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-arm64.tar.xz) | 41.2 MiB | `native/darwin/arm64` |
-| [mise-v2026.12.22-macos-arm64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-arm64.tar.zst) | 62.0 MiB | `native/darwin/arm64` |
-| [mise-v2026.12.22-macos-x64](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-x64) | 225.9 MiB | `native/darwin/x64` |
-| [mise-v2026.12.22-macos-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-x64.tar.gz) | 88.3 MiB | `native/darwin/x64` |
-| [mise-v2026.12.22-macos-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-x64.tar.xz) | 59.0 MiB | `native/darwin/x64` |
-| [mise-v2026.12.22-macos-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-macos-x64.tar.zst) | 82.3 MiB | `native/darwin/x64` |
-| [mise-v2026.12.22-windows-arm64.exe](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-windows-arm64.exe) | 270.2 MiB | `native/win/arm64` |
-| [mise-v2026.12.22-windows-arm64.zip](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-windows-arm64.zip) | 95.3 MiB | `native/win/arm64` |
-| [mise-v2026.12.22-windows-x64.exe](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-windows-x64.exe) | 325.6 MiB | `native/win/x64` |
-| [mise-v2026.12.22-windows-x64.zip](https://github.com/jdx/mise/releases/download/v2026.12.22/mise-v2026.12.22-windows-x64.zip) | 104.6 MiB | `native/win/x64` |
-| [mise.bash](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.bash) | 5.5 KiB | `other` |
-| [mise.fish](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.fish) | 3.4 KiB | `other` |
-| [mise.powershell](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.powershell) | 4.6 KiB | `other` |
-| [mise.skill.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.skill.tar.gz) | 1.3 MiB | `native/unknown` |
-| [mise.usage.kdl](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.usage.kdl) | 662.6 KiB | `other` |
-| [mise.zsh](https://github.com/jdx/mise/releases/download/v2026.12.22/mise.zsh) | 5.7 KiB | `other` |
-| [packslip.sigstore.json](https://github.com/jdx/mise/releases/download/v2026.12.22/packslip.sigstore.json) | 43.2 KiB | `other` |
-| [SHASUMS256.asc](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS256.asc) | 4.9 KiB | `other` |
-| [SHASUMS256.txt](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS256.txt) | 4.0 KiB | `other` |
-| [SHASUMS256.txt.minisig](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS256.txt.minisig) | 309 B | `other` |
-| [SHASUMS512.asc](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS512.asc) | 7.5 KiB | `other` |
-| [SHASUMS512.txt](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS512.txt) | 6.7 KiB | `other` |
-| [SHASUMS512.txt.minisig](https://github.com/jdx/mise/releases/download/v2026.12.22/SHASUMS512.txt.minisig) | 309 B | `other` |
-| [v2026.12.22.tar.gz.sig](https://github.com/jdx/mise/releases/download/v2026.12.22/v2026.12.22.tar.gz.sig) | 566 B | `other` |
+| [install.ps1](https://github.com/jdx/mise/releases/download/v2026.12.23/install.ps1) | 12.8 KiB | `other` |
+| [install.ps1.minisig](https://github.com/jdx/mise/releases/download/v2026.12.23/install.ps1.minisig) | 306 B | `other` |
+| [install.ps1.sig](https://github.com/jdx/mise/releases/download/v2026.12.23/install.ps1.sig) | 5.5 KiB | `other` |
+| [install.sh](https://github.com/jdx/mise/releases/download/v2026.12.23/install.sh) | 18.7 KiB | `other` |
+| [install.sh.minisig](https://github.com/jdx/mise/releases/download/v2026.12.23/install.sh.minisig) | 305 B | `other` |
+| [install.sh.sig](https://github.com/jdx/mise/releases/download/v2026.12.23/install.sh.sig) | 7.1 KiB | `other` |
+| [mise-v2026.12.23-freebsd-x64](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-freebsd-x64) | 226.8 MiB | `other` |
+| [mise-v2026.12.23-freebsd-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-freebsd-x64.tar.gz) | 83.1 MiB | `native/unknown` |
+| [mise-v2026.12.23-freebsd-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-freebsd-x64.tar.xz) | 50.7 MiB | `other` |
+| [mise-v2026.12.23-freebsd-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-freebsd-x64.tar.zst) | 58.6 MiB | `other` |
+| [mise-v2026.12.23-linux-arm64](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64) | 212.6 MiB | `native/linux/arm64` |
+| [mise-v2026.12.23-linux-arm64-musl](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64-musl) | 213.7 MiB | `native/linux/arm64/musl` |
+| [mise-v2026.12.23-linux-arm64-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64-musl.tar.gz) | 84.9 MiB | `native/linux/arm64/musl` |
+| [mise-v2026.12.23-linux-arm64-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64-musl.tar.xz) | 48.8 MiB | `native/linux/arm64/musl` |
+| [mise-v2026.12.23-linux-arm64-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64-musl.tar.zst) | 60.4 MiB | `native/linux/arm64/musl` |
+| [mise-v2026.12.23-linux-arm64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64.tar.gz) | 84.2 MiB | `native/linux/arm64` |
+| [mise-v2026.12.23-linux-arm64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64.tar.xz) | 48.7 MiB | `native/linux/arm64` |
+| [mise-v2026.12.23-linux-arm64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-arm64.tar.zst) | 60.1 MiB | `native/linux/arm64` |
+| [mise-v2026.12.23-linux-armv7](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7) | 221.6 MiB | `native/linux/arm` |
+| [mise-v2026.12.23-linux-armv7-musl](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7-musl) | 222.5 MiB | `native/linux/arm/musl` |
+| [mise-v2026.12.23-linux-armv7-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7-musl.tar.gz) | 85.8 MiB | `native/linux/arm/musl` |
+| [mise-v2026.12.23-linux-armv7-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7-musl.tar.xz) | 49.9 MiB | `native/linux/arm/musl` |
+| [mise-v2026.12.23-linux-armv7-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7-musl.tar.zst) | 62.1 MiB | `native/linux/arm/musl` |
+| [mise-v2026.12.23-linux-armv7.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7.tar.gz) | 86.5 MiB | `native/linux/arm` |
+| [mise-v2026.12.23-linux-armv7.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7.tar.xz) | 50.5 MiB | `native/linux/arm` |
+| [mise-v2026.12.23-linux-armv7.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-armv7.tar.zst) | 62.8 MiB | `native/linux/arm` |
+| [mise-v2026.12.23-linux-x64](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64) | 246.3 MiB | `other` |
+| [mise-v2026.12.23-linux-x64-musl](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64-musl) | 224.9 MiB | `other` |
+| [mise-v2026.12.23-linux-x64-musl.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64-musl.tar.gz) | 75.2 MiB | `native/unknown` |
+| [mise-v2026.12.23-linux-x64-musl.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64-musl.tar.xz) | 47.2 MiB | `other` |
+| [mise-v2026.12.23-linux-x64-musl.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64-musl.tar.zst) | 53.9 MiB | `other` |
+| [mise-v2026.12.23-linux-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64.tar.gz) | 81.5 MiB | `native/unknown` |
+| [mise-v2026.12.23-linux-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64.tar.xz) | 49.4 MiB | `other` |
+| [mise-v2026.12.23-linux-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-linux-x64.tar.zst) | 59.0 MiB | `other` |
+| [mise-v2026.12.23-macos-arm64](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-arm64) | 184.9 MiB | `native/darwin/arm64` |
+| [mise-v2026.12.23-macos-arm64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-arm64.tar.gz) | 67.0 MiB | `native/darwin/arm64` |
+| [mise-v2026.12.23-macos-arm64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-arm64.tar.xz) | 41.6 MiB | `native/darwin/arm64` |
+| [mise-v2026.12.23-macos-arm64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-arm64.tar.zst) | 62.3 MiB | `native/darwin/arm64` |
+| [mise-v2026.12.23-macos-x64](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-x64) | 227.2 MiB | `native/darwin/x64` |
+| [mise-v2026.12.23-macos-x64.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-x64.tar.gz) | 88.9 MiB | `native/darwin/x64` |
+| [mise-v2026.12.23-macos-x64.tar.xz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-x64.tar.xz) | 59.5 MiB | `native/darwin/x64` |
+| [mise-v2026.12.23-macos-x64.tar.zst](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-macos-x64.tar.zst) | 82.9 MiB | `native/darwin/x64` |
+| [mise-v2026.12.23-windows-arm64.exe](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-arm64.exe) | 270.4 MiB | `native/win/arm64` |
+| [mise-v2026.12.23-windows-arm64.zip](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-arm64.zip) | 95.3 MiB | `native/win/arm64` |
+| [mise-v2026.12.23-windows-x64.exe](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-x64.exe) | 325.4 MiB | `native/win/x64` |
+| [mise-v2026.12.23-windows-x64.zip](https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-x64.zip) | 104.6 MiB | `native/win/x64` |
+| [mise.bash](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.bash) | 5.5 KiB | `other` |
+| [mise.fish](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.fish) | 3.4 KiB | `other` |
+| [mise.powershell](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.powershell) | 4.6 KiB | `other` |
+| [mise.skill.tar.gz](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.skill.tar.gz) | 1.3 MiB | `native/unknown` |
+| [mise.usage.kdl](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.usage.kdl) | 664.5 KiB | `other` |
+| [mise.zsh](https://github.com/jdx/mise/releases/download/v2026.12.23/mise.zsh) | 5.7 KiB | `other` |
+| [packslip.sigstore.json](https://github.com/jdx/mise/releases/download/v2026.12.23/packslip.sigstore.json) | 43.0 KiB | `other` |
+| [SHASUMS256.asc](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS256.asc) | 4.9 KiB | `other` |
+| [SHASUMS256.txt](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS256.txt) | 4.0 KiB | `other` |
+| [SHASUMS256.txt.minisig](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS256.txt.minisig) | 309 B | `other` |
+| [SHASUMS512.asc](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS512.asc) | 7.5 KiB | `other` |
+| [SHASUMS512.txt](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS512.txt) | 6.7 KiB | `other` |
+| [SHASUMS512.txt.minisig](https://github.com/jdx/mise/releases/download/v2026.12.23/SHASUMS512.txt.minisig) | 309 B | `other` |
+| [v2026.12.23.tar.gz.sig](https://github.com/jdx/mise/releases/download/v2026.12.23/v2026.12.23.tar.gz.sig) | 566 B | `other` |
 
 ## Improve this data
 
@@ -129,4 +129,4 @@ Install metadata for mise lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:19Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:50Z._
