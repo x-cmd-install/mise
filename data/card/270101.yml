@@ -1,0 +1,230 @@
+about:
+  description: "dev tools, env vars, task runner"
+  license: MIT
+  homepage: https://mise.jdx.dev
+  head: 1ee272d
+  archived: false
+  latestVersion: "v2026.12.23"
+  latestRelease: "v2026.12.23"
+  latestPrerelease: ""
+  collectedAt: 2027-01-01T07:45:51Z
+timeline:
+  created: 2023-01-09
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 37666
+  watcher: 52
+  fork: 1594
+  release: 709
+  contributor: 1078
+  pullRequest: 11788
+  issue: 2292
+language:
+  Rust: 41673869
+  Shell: 8519870
+  PowerShell: 604931
+  Python: 214968
+  Ruby: 109755
+  Lua: 44750
+  JavaScript: 33977
+  Nix: 20267
+  Dockerfile: 8848
+  Pkl: 6552
+  Xonsh: 5036
+  Objective-C: 3373
+  Swift: 3164
+  Go: 2061
+  TypeScript: 810
+  Batchfile: 3
+totalBytes: 51252234
+recent:
+  last30d:
+    since: 2026-12-02
+    release: 23
+    mergedPR: 1098
+    openPR: 4
+    closedIssue: 231
+    openIssue: 0
+    commit: 2019
+  last60d:
+    since: 2026-11-02
+    release: 41
+    mergedPR: 1764
+    openPR: 4
+    closedIssue: 480
+    openIssue: 0
+    commit: 3371
+  last90d:
+    since: 2026-10-03
+    release: 65
+    mergedPR: 2652
+    openPR: 4
+    closedIssue: 683
+    openIssue: 0
+    commit: 4979
+  last180d:
+    since: 2026-07-05
+    release: 100
+    mergedPR: 4887
+    openPR: 4
+    closedIssue: 723
+    openIssue: 0
+    commit: 7731
+  last360d:
+    since: 2026-01-06
+    release: 100
+    mergedPR: 6768
+    openPR: 4
+    closedIssue: 723
+    openIssue: 0
+    commit: 10650
+  last720d:
+    since: 2025-01-11
+    release: 100
+    mergedPR: 8502
+    openPR: 4
+    closedIssue: 798
+    openIssue: 0
+    commit: 8762
+total:
+  release: 709
+  mergedPR: 10589
+  openPR: 4
+  closedIssue: 2292
+  openIssue: 0
+  commit: 12268
+---
+path: /home/runner/.x-repo/github.com/jdx/mise
+collectedAt: 2027-01-01T07:46:22Z
+loc:
+  Rust:
+    code: 899690
+    comments: 48161
+    blanks: 66389
+    files: 1589
+  Bash:
+    code: 168038
+    comments: 30310
+    blanks: 27717
+    files: 2445
+  Yaml:
+    code: 119860
+    comments: 179
+    blanks: 782
+    files: 4
+  Json:
+    code: 31353
+    comments: 0
+    blanks: 0
+    files: 31
+  Toml:
+    code: 14944
+    comments: 742
+    blanks: 1162
+    files: 1108
+  PowerShell:
+    code: 10581
+    comments: 1526
+    blanks: 1126
+    files: 138
+  Lua:
+    code: 8262
+    comments: 1823
+    blanks: 1325
+    files: 244
+  TypeScript:
+    code: 5609
+    comments: 247
+    blanks: 161
+    files: 18
+  Sh:
+    code: 4747
+    comments: 739
+    blanks: 610
+    files: 63
+  Python:
+    code: 4477
+    comments: 190
+    blanks: 547
+    files: 30
+  Ruby:
+    code: 2382
+    comments: 387
+    blanks: 423
+    files: 6
+  JavaScript:
+    code: 959
+    comments: 49
+    blanks: 56
+    files: 10
+  Nix:
+    code: 552
+    comments: 75
+    blanks: 18
+    files: 6
+  Vue:
+    code: 423
+    comments: 2
+    blanks: 24
+    files: 16
+  Fish:
+    code: 393
+    comments: 106
+    blanks: 124
+    files: 9
+  Dockerfile:
+    code: 199
+    comments: 32
+    blanks: 38
+    files: 10
+  Svg:
+    code: 104
+    comments: 7
+    blanks: 0
+    files: 7
+  ObjectiveC:
+    code: 60
+    comments: 4
+    blanks: 4
+    files: 1
+  Go:
+    code: 56
+    comments: 6
+    blanks: 3
+    files: 1
+  Swift:
+    code: 51
+    comments: 11
+    blanks: 5
+    files: 1
+  RPMSpecfile:
+    code: 18
+    comments: 0
+    blanks: 3
+    files: 1
+  Batch:
+    code: 3
+    comments: 1
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 96741
+    blanks: 33563
+    files: 1083
+  Text:
+    code: 0
+    comments: 1452
+    blanks: 334
+    files: 10
+total:
+  code: 1286320
+  comments: 252569
+  blanks: 139662
+  files: 6833
+---
+
+---
